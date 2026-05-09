@@ -1,0 +1,26 @@
+[
+  {
+    "ticker": "AAPL",
+    "strategy": "Cash-Secured Put",
+    "entry_range": "$1.85-$2.10",
+    "expiration_date": "2026-06-12",
+    "strike_price": 180,
+    "estimated_max_profit": 210,
+    "estimated_max_loss": 17790,
+    "breakeven_price": 177.9,
+    "confidence_score": 73,
+    "risk_rating": "Low"
+  },
+  {
+    "ticker": "SPY",
+    "strategy": "Long Put",
+    "entry_range": "$3.20-$3.65 debit",
+    "expiration_date": "2026-05-29",
+    "strike_price": 500,
+    "estimated_max_profit": 1200,
+    "estimated_max_loss": 365,
+    "breakeven_price": 496.35,
+    "confidence_score": 61,
+    "risk_rating": "Medium"
+  }
+]
